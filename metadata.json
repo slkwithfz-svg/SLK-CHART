@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Charts",
+  "description": "High-performance web financial charting platform with 60–120fps canvas rendering, 62 technical indicators, full drawing toolkit, scripting, backtesting, and multi-chart workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
